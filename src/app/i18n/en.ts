@@ -22,6 +22,7 @@ export const en: Dictionary = {
     home: 'Soufiane Aloui El Idrissi — home',
     stack: 'Tech stack',
     downloadCv: 'Download CV in',
+    langNames: { en: 'English', fr: 'French' },
   },
   hero: {
     status: 'Open to full-stack opportunities',
@@ -52,6 +53,7 @@ export const en: Dictionary = {
     intro: 'Each project ends with the technical choice that mattered most.',
     keyDecision: 'Key decision',
     details: 'Details',
+    caseStudyOf: 'case study:',
     privateRepo: 'GitHub · private',
     privateTitle: 'Private codebase',
     github: 'GitHub',

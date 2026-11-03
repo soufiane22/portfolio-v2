@@ -47,6 +47,17 @@ describe('content', () => {
     expect(missing).toEqual([]);
   });
 
+  it('uses a non-breaking space in French figures (30 000, 90 %)', () => {
+    const french = (value: unknown): string[] => {
+      if (Array.isArray(value)) return value.flatMap(french);
+      if (!value || typeof value !== 'object') return [];
+      return Object.entries(value).flatMap(([key, v]) => (key === 'fr' ? strings(v) : french(v)));
+    };
+    const plainSpace = /\d (\d{3}\b|%)/;
+    const offenders = [...french([about, experience, projects, skills, notes, caseStudies]), ...strings(dictionaries.fr)];
+    expect(offenders.filter((s) => plainSpace.test(s))).toEqual([]);
+  });
+
   it('points every CV link at a file that exists in public/', () => {
     // Tests run from the workspace root; a renamed PDF would otherwise only show up as a 404 in production.
     const missing = LANGS.map((lang) => profile.cv[lang]).filter((href) => !existsSync(join(process.cwd(), 'public', href)));

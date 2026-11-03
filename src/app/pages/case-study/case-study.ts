@@ -8,6 +8,7 @@ import { SiteFooter } from '../../components/site-footer/site-footer';
 import { ThemeToggle } from '../../components/theme-toggle/theme-toggle';
 import { caseStudies, findCaseStudy, type CaseStudy } from '../../content/case-studies';
 import { Seo } from '../../core/seo.service';
+import { FigurePipe } from '../../shared/figure.pipe';
 import { dictionaries, type Lang } from '../../i18n';
 
 /** Page sections in display order. Optional ones are skipped when the case study lacks them. */
@@ -48,7 +49,7 @@ const isPresent = (study: CaseStudy, key: SectionKey): boolean => {
 
 @Component({
   selector: 'app-case-study-page',
-  imports: [RouterLink, LangSwitch, ThemeToggle, SiteFooter, ArchitectureFigure, VideoEmbed, ScreenGallery],
+  imports: [RouterLink, LangSwitch, ThemeToggle, SiteFooter, ArchitectureFigure, VideoEmbed, ScreenGallery, FigurePipe],
   templateUrl: './case-study.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

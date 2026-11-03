@@ -29,8 +29,8 @@
         <div class="flex justify-between gap-4 border-b border-line-2 py-3.5">
           <dt class="text-mute">{{ dict().contact.cv }}</dt>
           <dd class="m-0 flex gap-3.5">
-            <a [href]="profile.cv.en" download lang="en">{{ dict().contact.english }} ↓</a>
-            <a [href]="profile.cv.fr" download lang="fr">{{ dict().contact.french }} ↓</a>
+            <a [href]="profile.cv.en" download [attr.aria-label]="cvLabels().en">{{ dict().contact.english }} ↓</a>
+            <a [href]="profile.cv.fr" download [attr.aria-label]="cvLabels().fr">{{ dict().contact.french }} ↓</a>
           </dd>
         </div>
       </dl>

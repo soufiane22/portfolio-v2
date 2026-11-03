@@ -16,4 +16,10 @@ export class Hero {
   readonly dict = input.required<Dictionary>();
   protected readonly profile = profile;
   protected readonly langs = LANGS;
+
+  /** "Download CV in English (EN, PDF)": keeps the visible "en" / "fr" in the accessible name. */
+  protected cvLabel(cvLang: Lang): string {
+    const a11y = this.dict().a11y;
+    return `${a11y.downloadCv} ${a11y.langNames[cvLang]} (${cvLang.toUpperCase()}, PDF)`;
+  }
 }

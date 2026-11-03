@@ -26,7 +26,7 @@ export const projects: readonly Project[] = [
     id: 'matys',
     org: { en: 'Matys by Cegid', fr: 'Matys by Cegid' },
     period: { en: 'Sep 2024 — now', fr: 'Sept. 2024 — aujourd’hui' },
-    title: { en: 'Accounting SaaS for 30,000+ users', fr: 'SaaS de comptabilité pour 30 000+ utilisateurs' },
+    title: { en: 'Accounting SaaS for 30,000+ users', fr: 'SaaS de comptabilité pour 30 000+ utilisateurs' },
     summary: {
       en: 'E-invoicing screens for the French reform: invoice processing, e-invoice statuses and onboarding to certified platforms. 340+ merged pull requests.',
       fr: 'Écrans de la facture électronique pour la réforme française : traitement des factures, statuts et onboarding vers les plateformes agréées. Plus de 340 pull requests mergées.',
@@ -46,7 +46,7 @@ export const projects: readonly Project[] = [
     title: { en: 'ERP for government contracting', fr: 'ERP pour la sous-traitance gouvernementale' },
     summary: {
       en: '30+ modules for 200+ employees, from SAM.gov opportunities and proposals to contracts, vendor bills and P&L. Excel work dropped by 90%.',
-      fr: 'Plus de 30 modules pour plus de 200 employés, des opportunités SAM.gov et propositions jusqu’aux contrats, factures fournisseurs et P&L. Le travail sous Excel a baissé de 90 %.',
+      fr: 'Plus de 30 modules pour plus de 200 employés, des opportunités SAM.gov et propositions jusqu’aux contrats, factures fournisseurs et P&L. Le travail sous Excel a baissé de 90 %.',
     },
     stack: ['Angular', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'QuickBooks API'],
     decision: {

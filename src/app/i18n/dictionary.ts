@@ -1,3 +1,5 @@
+import type { Lang } from './lang';
+
 export interface Dictionary {
   readonly meta: { readonly title: string; readonly description: string };
   readonly skip: string;
@@ -16,6 +18,8 @@ export interface Dictionary {
     readonly home: string;
     readonly stack: string;
     readonly downloadCv: string;
+    /** Language names as read in this dictionary's language, for screen-reader labels. */
+    readonly langNames: Readonly<Record<Lang, string>>;
   };
   readonly hero: {
     readonly status: string;
@@ -44,6 +48,8 @@ export interface Dictionary {
     readonly intro: string;
     readonly keyDecision: string;
     readonly details: string;
+    /** Precedes the project title in the accessible name of the "Details" link. */
+    readonly caseStudyOf: string;
     readonly privateRepo: string;
     readonly privateTitle: string;
     readonly github: string;

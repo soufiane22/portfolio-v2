@@ -33,8 +33,7 @@
           <a
             [href]="profile.cv[l]"
             download
-            [attr.lang]="l"
-            [attr.aria-label]="dict().a11y.downloadCv + ' ' + l.toUpperCase()"
+            [attr.aria-label]="cvLabel(l)"
             class="rounded-full px-2.25 py-1.25 font-mono text-xs font-medium uppercase"
             [class.bg-line-2]="l === lang()"
             [class.text-mute]="l !== lang()"

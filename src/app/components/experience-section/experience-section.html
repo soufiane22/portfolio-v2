@@ -40,7 +40,7 @@
               <ul class="m-0 mt-3.5 flex list-none flex-wrap gap-2 p-0">
                 @for (badge of badges; track badge.value + badge.label.en) {
                   <li class="rounded-md bg-accent-soft px-2.5 py-1 font-mono text-xs font-medium text-accent">
-                    {{ badge.value }} {{ badge.label[lang()] }}
+                    {{ badge.value | figure: lang() }} {{ badge.label[lang()] }}
                   </li>
                 }
               </ul>

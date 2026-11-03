@@ -27,6 +27,11 @@ export class ContactSection {
   /** Mail-client fallback carrying what the visitor typed, shown when sending fails. */
   protected readonly fallbackUrl = signal(`mailto:${profile.email}`);
   protected readonly whatsappUrl = computed(() => buildWhatsappUrl(profile.phone, this.dict().contact.whatsappMessage));
+  /** "Français — Télécharger le CV (PDF)": starts with the visible link text, then says what it does. */
+  protected readonly cvLabels = computed(() => {
+    const { contact, hero } = this.dict();
+    return { en: `${contact.english} — ${hero.downloadCv} (PDF)`, fr: `${contact.french} — ${hero.downloadCv} (PDF)` };
+  });
 
   protected async submit(event: SubmitEvent): Promise<void> {
     event.preventDefault();

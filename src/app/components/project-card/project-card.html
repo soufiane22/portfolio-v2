@@ -34,7 +34,7 @@
 
   <div class="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[13px] font-medium">
     @if (project().caseStudy; as slug) {
-      <a [routerLink]="['/', lang(), 'work', slug]">{{ dict().work.details }} →</a>
+      <a [routerLink]="['/', lang(), 'work', slug]" [attr.aria-label]="detailsLabel()">{{ dict().work.details }} →</a>
     }
     @for (repo of project().repos; track repo.href) {
       <a [href]="repo.href" target="_blank" rel="noopener">{{ repo.label ?? dict().work.github }} ↗</a>

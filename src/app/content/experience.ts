@@ -37,7 +37,7 @@ export const experience: readonly Job[] = [
     },
     summary: {
       en: 'Core accounting and invoicing modules of a SaaS used by 30,000+ users, in Angular 17 within an Nx monorepo: entry screens, invoices (OCR, Factur-X), totals with net, VAT and advance payments, and the onboarding flow to certified e-invoicing platforms.',
-      fr: 'Modules cœur de comptabilité et de facturation d’un SaaS utilisé par plus de 30 000 utilisateurs, en Angular 17 dans un monorepo Nx : écrans de saisie, factures (OCR, Factur-X), calcul des totaux (net, TVA, acomptes) et parcours d’onboarding vers les plateformes de facturation électronique agréées.',
+      fr: 'Modules cœur de comptabilité et de facturation d’un SaaS utilisé par plus de 30 000 utilisateurs, en Angular 17 dans un monorepo Nx : écrans de saisie, factures (OCR, Factur-X), calcul des totaux (net, TVA, acomptes) et parcours d’onboarding vers les plateformes de facturation électronique agréées.',
     },
     badges: [{ value: '30,000+', label: { en: 'users', fr: 'utilisateurs' } }],
     stack: ['Angular 17', 'Nx', 'Signals', 'NgRx', 'RxJS', 'NG-ZORRO', 'OAuth 2.0 / OIDC', 'Azure DevOps'],

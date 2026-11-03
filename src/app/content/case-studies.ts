@@ -116,7 +116,7 @@ export const caseStudies: readonly CaseStudy[] = [
     slug: 'matys',
     number: 1,
     org: 'Matys by Cegid',
-    title: { en: 'Accounting SaaS for 30,000+ users', fr: 'SaaS de comptabilité pour 30 000+ utilisateurs' },
+    title: { en: 'Accounting SaaS for 30,000+ users', fr: 'SaaS de comptabilité pour 30 000+ utilisateurs' },
     role: { en: 'Software engineer (front-end / Angular)', fr: 'Ingénieur logiciel (front-end / Angular)' },
     period: { en: 'Sep 2024 — now', fr: 'Sept. 2024 — aujourd’hui' },
     team: { en: 'Team of 15+ developers', fr: 'Équipe de plus de 15 développeurs' },
@@ -128,7 +128,7 @@ export const caseStudies: readonly CaseStudy[] = [
     context: [
       {
         en: 'An accounting SaaS used by more than 30,000 users, built in Angular 17 inside an Nx monorepo that holds two applications: Compta, and Digicompta — the invoice dematerialisation and e-invoicing app.',
-        fr: 'Un SaaS de comptabilité utilisé par plus de 30 000 utilisateurs, construit en Angular 17 dans un monorepo Nx qui regroupe deux applications : Compta, et Digicompta — la dématérialisation des factures et la facture électronique.',
+        fr: 'Un SaaS de comptabilité utilisé par plus de 30 000 utilisateurs, construit en Angular 17 dans un monorepo Nx qui regroupe deux applications : Compta, et Digicompta — la dématérialisation des factures et la facture électronique.',
       },
       {
         en: 'I work mostly on Digicompta, in a team of 15+ developers. Releases go through Azure DevOps pipelines; authentication uses OAuth 2.0 / OIDC, shared with the other products of the suite.',
@@ -612,7 +612,7 @@ export const caseStudies: readonly CaseStudy[] = [
     contribution: {
       summary: {
         en: '1,388 commits between January 2023 and July 2024 — about a quarter of the project’s history, second among 10+ contributors.',
-        fr: '1 388 commits entre janvier 2023 et juillet 2024 — environ un quart de l’historique du projet, deuxième sur plus de 10 contributeurs.',
+        fr: '1 388 commits entre janvier 2023 et juillet 2024 — environ un quart de l’historique du projet, deuxième sur plus de 10 contributeurs.',
       },
       items: [
         {
@@ -647,7 +647,7 @@ export const caseStudies: readonly CaseStudy[] = [
     ],
     outcome: {
       en: 'One platform now carries the contract lifecycle for 200+ employees. Manual Excel work dropped by 90%, and automated approvals, reminders and notifications save more than 30 hours of manual work every week.',
-      fr: 'Une seule plateforme porte désormais le cycle de vie des contrats pour plus de 200 employés. Le travail manuel sous Excel a baissé de 90 %, et les validations, rappels et notifications automatisés font gagner plus de 30 heures de travail manuel chaque semaine.',
+      fr: 'Une seule plateforme porte désormais le cycle de vie des contrats pour plus de 200 employés. Le travail manuel sous Excel a baissé de 90 %, et les validations, rappels et notifications automatisés font gagner plus de 30 heures de travail manuel chaque semaine.',
     },
     stack: [
       'Angular 13',
