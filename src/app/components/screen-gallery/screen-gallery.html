@@ -9,6 +9,7 @@
     tabindex="0"
     role="region"
     aria-roledescription="carousel"
+    data-lenis-prevent
     [attr.aria-label]="label()"
     [class.snap-x]="!dragging()"
     [class.snap-mandatory]="!dragging()"
@@ -96,6 +97,7 @@
 </div>
 
 <dialog
+  data-lenis-prevent
   #dialog
   tabindex="-1"
   (click)="onDialogClick($event)"

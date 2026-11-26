@@ -45,13 +45,13 @@ export const projects: readonly Project[] = [
     period: { en: 'Dec 2022 — Aug 2024', fr: 'Déc. 2022 — Août 2024' },
     title: { en: 'ERP for government contracting', fr: 'ERP pour la sous-traitance gouvernementale' },
     summary: {
-      en: '30+ modules for 200+ employees, from SAM.gov opportunities and proposals to contracts, vendor bills and P&L. Excel work dropped by 90%.',
-      fr: 'Plus de 30 modules pour plus de 200 employés, des opportunités SAM.gov et propositions jusqu’aux contrats, factures fournisseurs et P&L. Le travail sous Excel a baissé de 90 %.',
+      en: '30+ modules for 200+ employees, from opportunities and proposals to contracts, vendor bills and P&L.',
+      fr: 'Plus de 30 modules pour plus de 200 employés, des opportunités et propositions jusqu’aux contrats, factures fournisseurs et P&L.',
     },
-    stack: ['Angular', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'QuickBooks API'],
+    stack: ['Angular', 'Node.js', 'Express', 'MongoDB', 'Socket.IO'],
     decision: {
-      en: 'Made the API the security boundary: every route chains role, department, Joi validation and record-level guards — 20+ roles across 13 departments.',
-      fr: 'Faire de l’API la frontière de sécurité : chaque route enchaîne contrôles de rôle, de département, validation Joi et accès à l’enregistrement — plus de 20 rôles répartis dans 13 départements.',
+      en: 'Made the API the security boundary: every route checks role, department, input and record access (20+ roles, 13 departments).',
+      fr: 'Faire de l’API la frontière de sécurité : chaque route contrôle rôle, département, saisie et accès à l’enregistrement (plus de 20 rôles, 13 départements).',
     },
     repos: [],
     caseStudy: 'sanford',
@@ -65,13 +65,13 @@ export const projects: readonly Project[] = [
       fr: 'Système de gestion et de suivi de la production et des employés',
     },
     summary: {
-      en: 'Team leads declare hours, output and scrap per fabrication order and record shift presence per production line on a tablet; the system computes productivity, scrap rate and non-value-added hours per line and product, validated and charted on the web.',
-      fr: 'Les chefs d’équipe déclarent sur tablette heures, production et scrap par ordre de fabrication et pointent la présence par ligne de production ; le système calcule productivité, taux de scrap et heures non à valeur ajoutée par ligne et par produit, validés et suivis sur le web.',
+      en: 'Team leads declare hours, output and scrap on a tablet; the web app tracks productivity and scrap rate per production line.',
+      fr: 'Les chefs d’équipe déclarent heures, production et scrap sur tablette ; l’application web suit productivité et taux de scrap par ligne.',
     },
-    stack: ['Spring Boot', 'MongoDB', 'Angular', 'PrimeNG', 'Android', 'Java', 'MVVM', 'Retrofit'],
+    stack: ['Spring Boot', 'Angular', 'Android', 'MongoDB'],
     decision: {
-      en: 'One Spring Boot REST API serves both the Angular web app and the Android tablet app, with the architecture designed up front in UML.',
-      fr: 'Une seule API REST Spring Boot sert à la fois l’application web Angular et l’application Android sur tablette, avec l’architecture conçue en amont en UML.',
+      en: 'One Spring Boot REST API serves both the Angular web app and the Android tablet app.',
+      fr: 'Une seule API REST Spring Boot sert à la fois l’application web Angular et l’application Android sur tablette.',
     },
     repos: [
       { href: 'https://github.com/soufiane22/ProductionManagmentBackEnd', label: 'GitHub · Backend' },

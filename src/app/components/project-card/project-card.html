@@ -1,6 +1,10 @@
+<!--
+  The whole card opens the case study: the "Details" link stretches over it (::after), so it stays a
+  real link (keyboard, middle-click, screen readers). Other links sit above it with `relative z-1`.
+-->
 <article
   appReveal
-  class="flex h-full flex-col gap-5 rounded-2xl p-[clamp(1.375rem,3vw,2rem)] transition-[border-color,transform] duration-250 hover:-translate-y-[3px] hover:border-accent"
+  class="group relative flex h-full flex-col gap-5 rounded-2xl p-[clamp(1.375rem,3vw,2rem)] transition-[border-color,translate,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:border-accent hover:shadow-[0_24px_48px_-28px_var(--accent)] has-[.card-link:focus-visible]:outline-2 has-[.card-link:focus-visible]:outline-offset-4 has-[.card-link:focus-visible]:outline-accent"
   [class]="project().inProgress ? 'border border-dashed border-line bg-transparent' : 'border border-line bg-bg-2'"
 >
   <div class="flex justify-between gap-3 font-mono text-xs text-mute">
@@ -15,7 +19,7 @@
   </div>
 
   <div class="flex flex-col gap-2.5">
-    <h3 class="m-0 text-[clamp(1.5rem,2.6vw,1.875rem)] leading-[1.1] font-semibold tracking-[-0.025em]">
+    <h3 class="m-0 text-[clamp(1.5rem,2.6vw,1.875rem)] leading-[1.1] font-semibold tracking-[-0.025em] transition-colors duration-300 group-hover:text-accent">
       {{ project().title[lang()] }}
     </h3>
     <p class="m-0 text-base leading-[1.55] text-fg-2">{{ project().summary[lang()] }}</p>
@@ -34,12 +38,18 @@
 
   <div class="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[13px] font-medium">
     @if (project().caseStudy; as slug) {
-      <a [routerLink]="['/', lang(), 'work', slug]" [attr.aria-label]="detailsLabel()">{{ dict().work.details }} →</a>
+      <a
+        [routerLink]="['/', lang(), 'work', slug]"
+        [attr.aria-label]="detailsLabel()"
+        class="card-link text-accent after:absolute after:inset-0 after:rounded-2xl after:content-[''] focus-visible:outline-none"
+        >{{ dict().work.details }}
+        <span aria-hidden="true" class="inline-block transition-transform duration-300 group-hover:translate-x-1">→</span></a
+      >
     }
     @for (repo of project().repos; track repo.href) {
-      <a [href]="repo.href" target="_blank" rel="noopener">{{ repo.label ?? dict().work.github }} ↗</a>
+      <a [href]="repo.href" target="_blank" rel="noopener" class="relative z-1">{{ repo.label ?? dict().work.github }} ↗</a>
     } @empty {
-      <span class="text-mute" [attr.title]="dict().work.privateTitle">{{ dict().work.privateRepo }}</span>
+      <span class="relative z-1 text-mute" [attr.title]="dict().work.privateTitle">{{ dict().work.privateRepo }}</span>
     }
   </div>
 </article>

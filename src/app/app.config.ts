@@ -8,6 +8,7 @@ import {
   withViewTransitions,
 } from '@angular/router';
 import { routes } from './app.routes';
+import { Motion } from './core/motion';
 import { ScrollManager } from './core/scroll-manager';
 
 export const appConfig: ApplicationConfig = {
@@ -24,6 +25,7 @@ export const appConfig: ApplicationConfig = {
       withViewTransitions(),
     ),
     provideAppInitializer(() => inject(ScrollManager).init()),
+    provideAppInitializer(() => inject(Motion).init()),
     provideClientHydration(withEventReplay(), withIncrementalHydration()),
   ],
 };

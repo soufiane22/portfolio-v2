@@ -4,6 +4,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Router, Scroll } from '@angular/router';
 import { filter } from 'rxjs';
 import { AnchorScroll } from './anchor-scroll';
+import { Motion } from './motion';
 
 /** Distance from the top of the viewport where we pick the element to keep in place (below the sticky header). */
 const PROBE_Y = 120;
@@ -27,6 +28,7 @@ export class ScrollManager {
   private readonly router = inject(Router);
   private readonly viewport = inject(ViewportScroller);
   private readonly anchorScroll = inject(AnchorScroll);
+  private readonly motion = inject(Motion);
   private readonly destroyRef = inject(DestroyRef);
   private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
   private kept: KeptPosition | null = null;
@@ -77,7 +79,7 @@ export class ScrollManager {
     }
     if (event.anchor) {
       const target = this.doc.getElementById(event.anchor);
-      if (target) target.scrollIntoView({ block: 'start' });
+      if (target) this.motion.scrollTo(target);
       else this.anchorScroll.scrollWhenReady(event.anchor);
       return;
     }
