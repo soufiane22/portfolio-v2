@@ -10,6 +10,7 @@
     role="region"
     aria-roledescription="carousel"
     data-lenis-prevent
+    data-motion="gallery"
     [attr.aria-label]="label()"
     [class.snap-x]="!dragging()"
     [class.snap-mandatory]="!dragging()"
@@ -35,7 +36,9 @@
           [class.cursor-grabbing]="dragging()"
         >
           <span aria-hidden="true" class="absolute top-1 left-1/2 size-1 -translate-x-1/2 rounded-full bg-white/25"></span>
+          <!-- Unmasked in turn when the gallery enters (core/motion gallery recipe). -->
           <img
+            data-part="image"
             [ngSrc]="item.src"
             [width]="item.width"
             [height]="item.height"

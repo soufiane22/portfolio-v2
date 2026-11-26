@@ -134,25 +134,56 @@
 [data-theme='light'] .theme-icon-light { display: inline; }
 
 /* Hero intro: plays from the first paint, no JavaScript involved. Elements rise in order of --intro.
-   Scroll reveals and the rest of the motion live in core/motion.ts (GSAP + Lenis). */
+   Scroll reveals and the rest of the motion live in core/motion/ (GSAP + Lenis). */
 @keyframes intro-rise {
   from { opacity: 0; transform: translateY(18px); }
 }
-/* The name and tagline are the largest paint (LCP): they slide but never start transparent,
-   otherwise the browser only counts them as painted once the fade ends. */
-@keyframes intro-slide {
-  from { transform: translateY(22px); }
+/* The tagline is the largest paint (LCP): it comes into focus but never starts transparent,
+   otherwise the browser only counts it as painted once the fade ends. */
+@keyframes intro-focus {
+  from { transform: translateY(16px); filter: blur(8px); }
 }
 .intro {
   animation: intro-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   animation-delay: calc(var(--intro, 0) * 90ms);
 }
-.intro:is(h1, .intro-lcp) {
-  animation-name: intro-slide;
-  animation-delay: 0ms;
+.intro.intro-lcp {
+  animation-name: intro-focus;
+  animation-duration: 1.2s;
+  animation-delay: 120ms;
 }
 
-/* Lenis (added by core/motion.ts): it drives the scroll itself, so native smooth scrolling must be off. */
+/* Hero name: each word rises out of its own mask, one after the other. Clipped vertically only, so
+   the tight tracking never cuts a letter; the padding leaves room for descenders. */
+@keyframes word-rise {
+  from { transform: translateY(105%); }
+}
+.word-mask {
+  display: inline-block;
+  overflow-x: visible;
+  overflow-y: clip;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+  vertical-align: top;
+}
+.word-mask > .word {
+  display: inline-block;
+  animation: word-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--w, 0) * 75ms);
+}
+
+/* Line masks added by SplitText (`[appSplit]` headings): room for descenders while the lines rise. */
+.split-line-mask {
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+
+/* Project cards: a soft light that follows the pointer (position set by core/motion/recipes.ts). */
+.card-glow {
+  background: radial-gradient(28rem circle at var(--mx, 50%) var(--my, 0%), var(--accent-soft), transparent 65%);
+}
+
+/* Lenis (added by core/motion/motion.ts): it drives the scroll itself, so native smooth scrolling must be off. */
 html.lenis,
 html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }

@@ -8,7 +8,7 @@ import {
   withViewTransitions,
 } from '@angular/router';
 import { routes } from './app.routes';
-import { Motion } from './core/motion';
+import { Motion } from './core/motion/motion';
 import { ScrollManager } from './core/scroll-manager';
 
 export const appConfig: ApplicationConfig = {
