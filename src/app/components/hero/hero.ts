@@ -16,6 +16,8 @@ export class Hero {
   readonly dict = input.required<Dictionary>();
   protected readonly profile = profile;
   protected readonly langs = LANGS;
+  /** The name rises word by word (styles.css `.word-mask`). */
+  protected readonly nameWords = profile.name.split(' ');
 
   /** "Download CV in English (EN, PDF)": keeps the visible "en" / "fr" in the accessible name. */
   protected cvLabel(cvLang: Lang): string {

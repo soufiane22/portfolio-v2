@@ -36,6 +36,9 @@ module.exports = defineConfig([
   {
     files: ['**/*.html'],
     extends: [angular.configs.templateRecommended, angular.configs.templateAccessibility],
-    rules: {},
+    rules: {
+      // `[appSplit]` (shared/split.directive.ts) renders the element's text through `textContent`.
+      '@angular-eslint/template/elements-content': ['error', { allowList: ['appSplit'] }],
+    },
   },
 ]);

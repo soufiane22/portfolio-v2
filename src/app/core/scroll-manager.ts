@@ -4,7 +4,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Router, Scroll } from '@angular/router';
 import { filter } from 'rxjs';
 import { AnchorScroll } from './anchor-scroll';
-import { Motion } from './motion';
+import { Motion } from './motion/motion';
 
 /** Distance from the top of the viewport where we pick the element to keep in place (below the sticky header). */
 const PROBE_Y = 120;

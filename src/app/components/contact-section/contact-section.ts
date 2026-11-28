@@ -4,6 +4,7 @@ import { sendContactMessage } from '../../core/contact-form';
 import { buildWhatsappUrl } from '../../core/whatsapp';
 import type { Dictionary, Lang } from '../../i18n';
 import { Reveal } from '../../shared/reveal.directive';
+import { Split } from '../../shared/split.directive';
 
 /** Builds the mailto link offered when sending fails. Exported for unit tests. */
 export function buildMailto(email: string, subject: string, name: string, from: string, message: string): string {
@@ -15,7 +16,7 @@ type Status = 'idle' | 'sending' | 'sent' | 'error';
 
 @Component({
   selector: 'app-contact-section',
-  imports: [Reveal],
+  imports: [Reveal, Split],
   templateUrl: './contact-section.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
