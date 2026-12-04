@@ -82,6 +82,13 @@ export const en: Dictionary = {
     errorFallback: 'Send it from your email app instead.',
   },
   footer: { backToTop: 'Back to top', location: 'Tangier' },
+  consent: {
+    label: 'Cookie consent',
+    text: 'I use Google Analytics to understand how this site is visited. It is only loaded if you accept.',
+    accept: 'Accept',
+    decline: 'Decline',
+    settings: 'Cookie settings',
+  },
   caseStudy: {
     label: 'Case study',
     allWork: '← all work',

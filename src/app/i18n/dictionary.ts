@@ -78,6 +78,14 @@ export interface Dictionary {
     readonly errorFallback: string;
   };
   readonly footer: { readonly backToTop: string; readonly location: string };
+  /** Analytics consent banner, and the footer link that reopens it. */
+  readonly consent: {
+    readonly label: string;
+    readonly text: string;
+    readonly accept: string;
+    readonly decline: string;
+    readonly settings: string;
+  };
   readonly caseStudy: {
     readonly label: string;
     readonly allWork: string;

@@ -83,6 +83,13 @@ export const fr: Dictionary = {
     errorFallback: 'L’envoyer depuis votre messagerie.',
   },
   footer: { backToTop: 'Retour en haut', location: 'Tanger' },
+  consent: {
+    label: 'Consentement aux cookies',
+    text: 'J’utilise Google Analytics pour comprendre comment ce site est consulté. Il n’est chargé que si vous acceptez.',
+    accept: 'Accepter',
+    decline: 'Refuser',
+    settings: 'Gestion des cookies',
+  },
   caseStudy: {
     label: 'Étude de cas',
     allWork: '← tous les projets',
