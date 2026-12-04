@@ -32,7 +32,8 @@ describe('Home', () => {
     expect(current?.textContent?.trim().toLowerCase()).toBe('fr');
   });
 
-  it('links the CV download to the PDF of the chosen language', async () => {
+  // Skipped while the hero's Download CV button is commented out (hero.html): re-enable it with the button.
+  it.skip('links the CV download to the PDF of the chosen language', async () => {
     const en = await render('en');
     const fr = await render('fr');
     const main = (el: HTMLElement): string | null => el.querySelector('app-hero a[download]')?.getAttribute('href') ?? null;

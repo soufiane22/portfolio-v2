@@ -33,8 +33,27 @@
           <span aria-hidden="true" class="transition-transform duration-300 ease-out group-hover/cta:translate-y-0.5">↓</span></a
         >
       </span>
+      <!-- Solid pills so the links stay readable over the animated background. -->
+      <a
+        [href]="profile.links.github.href"
+        rel="noopener"
+        target="_blank"
+        style="--intro: 4.2"
+        class="intro inline-flex items-center rounded-full border border-line bg-hdr px-5.5 py-3.5 text-base font-medium text-fg-2 md:backdrop-blur-sm hover:border-accent hover:text-fg"
+        >GitHub ↗</a
+      >
+      <a
+        [href]="profile.links.linkedin.href"
+        rel="noopener"
+        target="_blank"
+        style="--intro: 4.6"
+        class="intro inline-flex items-center rounded-full border border-line bg-hdr px-5.5 py-3.5 text-base font-medium text-fg-2 md:backdrop-blur-sm hover:border-accent hover:text-fg"
+        >LinkedIn ↗</a
+      >
+      <!--
+        Download CV, hidden for now. To restore it, uncomment this block.
+        The label downloads the CV in the language of the current page; the pills pick either one.
       <div class="intro flex items-center rounded-full border border-line bg-hdr pr-1.5 text-base font-medium md:backdrop-blur-sm" style="--intro: 4.2">
-        <!-- The label downloads the CV in the language of the current page; the pills pick either one. -->
         <a [href]="profile.cv[lang()]" download class="btn py-3 pr-3 pl-5.5">{{ dict().hero.downloadCv }}</a>
         @for (l of langs; track l) {
           <a
@@ -48,26 +67,10 @@
           >
         }
       </div>
+      -->
     </div>
 
-    <!-- Solid pills so the links stay readable over the animated background. -->
-    <p class="intro m-0 flex flex-wrap items-center justify-center gap-x-3 gap-y-2.5 font-mono text-xs" style="--intro: 5">
-      <a
-        [href]="profile.links.github.href"
-        rel="noopener"
-        target="_blank"
-        class="rounded-full border border-line bg-hdr px-3.5 py-2 text-fg-2 md:backdrop-blur-sm hover:border-accent hover:text-fg"
-        >GitHub ↗</a
-      >
-      <a
-        [href]="profile.links.linkedin.href"
-        rel="noopener"
-        target="_blank"
-        class="rounded-full border border-line bg-hdr px-3.5 py-2 text-fg-2 md:backdrop-blur-sm hover:border-accent hover:text-fg"
-        >LinkedIn ↗</a
-      >
-      <span class="pl-1 text-fg-2">{{ dict().hero.location }}</span>
-    </p>
+    <p class="intro m-0 font-mono text-xs text-fg-2" style="--intro: 5">{{ dict().hero.location }}</p>
   </div>
 
   <!-- Last row of the first screen, over the terrain. -->
